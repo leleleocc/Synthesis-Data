@@ -1,0 +1,60 @@
+{
+  "source_repo": {
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "commit": "b29c606e28a01b1bc8c1351026a0fa6e616bf6c4"
+  },
+  "target": {
+    "languages": ["cpp", "c", "python", "shell"],
+    "domains": ["ml", "software"],
+    "subdomains": ["inference", "kernels", "systems"],
+    "tags": [
+      "ml",
+      "llm",
+      "inference",
+      "quantization",
+      "cli",
+      "build",
+      "cmake",
+      "cpp",
+      "debugging",
+      "repair",
+      "configuration",
+      "memory-management",
+      "performance",
+      "linux",
+      "testing",
+      "troubleshooting"
+    ],
+    "difficulty": "hard",
+    "oracle_types": ["result", "state", "behavior"],
+    "mechanisms": ["plant-fault", "configure-runtime", "build-matrix"],
+    "difficulty_policy": {
+      "require_trap": true,
+      "min_amplifiers": 1,
+      "max_amplifiers": 2,
+      "min_belief_lock": "medium",
+      "require_mode_diversity": true,
+      "forbid_knowledge_gap": true,
+      "opacity_is_not_difficulty": true
+    },
+    "induced_modes": [
+      "false-premise",
+      "false-shortcut",
+      "capability-limitation"
+    ],
+    "complexity_axes": [
+      "false-shortcut",
+      "evidence-ambiguity",
+      "cyclic-dependency",
+      "long-horizon",
+      "complex-environment",
+      "compound-task",
+      "live-constraint"
+    ]
+  },
+  "generation": {
+    "allow_external_assets": false,
+    "max_candidates": 3,
+    "min_repo_score": 0.2
+  }
+}
