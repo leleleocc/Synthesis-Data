@@ -1,0 +1,82 @@
+{
+  "source_repo": {
+    "url": "https://github.com/OISF/suricata",
+    "commit": "d681600f3648030a67f7d618d30742bfd5fe7169"
+  },
+  "target": {
+    "languages": [
+      "c",
+      "python",
+      "shell"
+    ],
+    "domains": [
+      "security",
+      "software"
+    ],
+    "subdomains": [
+      "network-security",
+      "forensics",
+      "systems"
+    ],
+    "tags": [
+      "network-security",
+      "networking",
+      "protocol",
+      "http",
+      "tls",
+      "dns",
+      "configuration",
+      "cli",
+      "debugging",
+      "repair",
+      "build",
+      "linux",
+      "log-analysis",
+      "alerting",
+      "testing",
+      "troubleshooting",
+      "parsing"
+    ],
+    "difficulty": "hard",
+    "oracle_types": [
+      "result",
+      "state",
+      "behavior"
+    ],
+    "mechanisms": [
+      "plant-fault",
+      "configure-runtime",
+      "protocol-decode"
+    ],
+    "difficulty_policy": {
+      "require_trap": true,
+      "min_amplifiers": 1,
+      "max_amplifiers": 2,
+      "min_belief_lock": "medium",
+      "require_mode_diversity": true,
+      "forbid_knowledge_gap": true,
+      "opacity_is_not_difficulty": true
+    },
+    "induced_modes": [
+      "false-premise",
+      "false-shortcut",
+      "capability-limitation",
+      "narrow-scope",
+      "symptom-anchor"
+    ],
+    "complexity_axes": [
+      "false-shortcut",
+      "evidence-ambiguity",
+      "cyclic-dependency",
+      "long-horizon",
+      "complex-environment",
+      "compound-task",
+      "live-constraint"
+    ]
+  },
+  "generation": {
+    "allow_external_assets": false,
+    "max_candidates": 5,
+    "min_repo_score": 0.2
+  }
+}
